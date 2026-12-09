@@ -9,4 +9,6 @@ These AI-assisted Lean 4 projects accompany my papers on models for dagger $(\in
 - **Part I. Dagger simplicial sets and unitary cores** · [Lean repository](https://github.com/Yonoha/dagger-models-lean-part-i) · [Paper](https://arxiv.org/abs/2608.29730)
 - **Part II. Dagger complete Segal spaces and the dagger Joyal–Tierney equivalence** · [Lean repository](https://github.com/Yonoha/dagger-models-lean-part-ii) · [Paper](https://arxiv.org/abs/2609.06935)
 
-- [Synthetic Higher Category Theory in Rzk](https://github.com/Yonoha/rzk-synthetic-category-theory)
+## Rezk formalization
+
+- [Synthetic Higher Category Theory](https://github.com/Yonoha/rzk-synthetic-category-theory)
